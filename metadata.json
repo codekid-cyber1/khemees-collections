@@ -1,0 +1,6 @@
+{
+  "name": "Khemees Collections",
+  "description": "Modest fashion storefront for Khemees Collections in Ilorin, Nigeria — Abayas, Jalabs, Hijabs, Khimars, and Islamic items with direct WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
