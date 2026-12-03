@@ -68,7 +68,7 @@ export default function Footer({ onSelectCategory }: FooterProps) {
                 aria-hidden="true"
               />
               <div>
-                <p className="font-display text-2xl font-semibold tracking-[-0.02em] text-[#1E1E1E] tabular-nums">
+                <p className="font-sans text-lg font-semibold tracking-[-0.01em] text-[#1E1E1E] lining-nums tabular-nums">
                   {CLIENT_PROOF}
                 </p>
               </div>
